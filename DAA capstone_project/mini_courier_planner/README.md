@@ -1,6 +1,10 @@
 # Mini-Courier Planner
 
 Capstone Assignment - Design & Analysis of Algorithms (ETCCDA302), K.R. Mangalam University.
+BY- ANUPRIYA AGARWAL
+ROLL NO.- 2501420005
+
+
 
 Given parcels and delivery points, the program (1) sorts parcels by deadline/priority,
 (2) picks the best set for one van trip with 0/1 knapsack DP, (3) finds shortest road distances
@@ -52,4 +56,4 @@ To use your own data, edit these files (destination names must exist in the grap
 | 4 Performance | `benchmark.py`, `outputs/runtime_chart.png`, `outputs/runtime_results.csv` |
 | 5 Report + demo | `docs/report.md`, `outputs/screenshots/` |
 
-Before submitting, add your name and roll number to this README.
+
